@@ -31,6 +31,23 @@ StudySprint is a web-based study planner that helps students record study sessio
 - Manage custom subjects.
 - Clear saved study data with confirmation.
 
+## Screenshots
+
+### Dashboard (desktop)
+![StudySprint dashboard](screenshots/dashboard.png)
+
+### Add a study session
+![Add a study session](screenshots/add-session.png)
+
+### Study history
+![Study history](screenshots/history.png)
+
+### Goals and settings
+![Goals and settings](screenshots/goals-settings.png)
+
+### Dashboard (mobile)
+![StudySprint mobile dashboard](screenshots/mobile-dashboard.png)
+
 ## How the weekly calculation works
 
 StudySprint uses a **rolling seven-day window**: today and the six calendar days immediately before today. It is not a fixed Monday-to-Sunday week. The same date window is used for weekly totals and related progress calculations.
